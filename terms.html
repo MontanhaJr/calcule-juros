@@ -1,0 +1,1008 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Termos de Uso — À Vista ou Parcelado</title>
+  <meta name="description" content="Termos de Uso do aplicativo À Vista ou Parcelado (Cash or Installments / Al Contado o En Cuotas), de Mauricio Montanha Junior.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#1e1633">
+  <link rel="icon" href="logo.png">
+  <style>
+    :root {
+      --bg: #f6f5fa;
+      --surface: #ffffff;
+      --text: #1e1633;
+      --muted: #5e5775;
+      --line: #dcd8e8;
+      --accent: #5b2be0;
+      --accent-soft: #ece8f8;
+      --shadow: 0 1px 2px rgba(0, 0, 0, .06);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #120e20;
+        --surface: #1d1730;
+        --text: #f3f0fb;
+        --muted: #b3aac9;
+        --line: #3a3154;
+        --accent: #a78bff;
+        --accent-soft: #2b2344;
+        --shadow: 0 1px 2px rgba(0, 0, 0, .4);
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    [hidden] { display: none !important; }
+
+    .wrap {
+      width: min(100% - 2rem, 780px);
+      margin-inline: auto;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background: var(--surface);
+      color: var(--text);
+      padding: .65rem 1rem;
+      z-index: 10;
+    }
+
+    .skip-link:focus { left: 1rem; top: 1rem; }
+
+    .site-header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: .9rem 0;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: .6rem;
+      font-weight: 700;
+      letter-spacing: -.01em;
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .brand img { flex: 0 0 auto; border-radius: 7px; }
+
+    .lang-toggle {
+      display: inline-flex;
+      gap: .15rem;
+      padding: .2rem;
+      background: var(--accent-soft);
+      border-radius: 999px;
+    }
+
+    .lang-toggle button {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      min-height: 44px;
+      padding: .35rem .8rem;
+      border-radius: 999px;
+      font: inherit;
+      font-size: .85rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .lang-toggle button[aria-pressed="true"] {
+      background: var(--surface);
+      color: var(--accent);
+      box-shadow: var(--shadow);
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    main { padding: 2.5rem 0 1rem; }
+
+    .eyebrow {
+      margin: 0 0 .5rem;
+      color: var(--accent);
+      font-size: .8rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2rem, 6vw, 2.75rem);
+      line-height: 1.15;
+      letter-spacing: -.03em;
+    }
+
+    .meta {
+      margin: .85rem 0 0;
+      color: var(--muted);
+      font-size: .9rem;
+    }
+
+    .lead {
+      margin: 1.25rem 0 0;
+      font-size: 1.05rem;
+      color: var(--text);
+    }
+
+    .toc {
+      margin: 2rem 0 0;
+      padding: 1.1rem 1.25rem 1.25rem;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+    }
+
+    .toc h2 {
+      margin: 0 0 .6rem;
+      font-size: .85rem;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .toc ol {
+      margin: 0;
+      padding-left: 1.2rem;
+      font-size: .93rem;
+    }
+
+    .toc li { margin: .25rem 0; }
+
+    .toc a {
+      color: var(--text);
+      text-decoration-color: var(--line);
+      text-underline-offset: 3px;
+    }
+
+    .toc a:hover { color: var(--accent); }
+
+    article section {
+      margin-top: 2.1rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--line);
+    }
+
+    h2 {
+      margin: 0 0 .75rem;
+      font-size: 1.2rem;
+      line-height: 1.35;
+      letter-spacing: -.01em;
+    }
+
+    h3 {
+      margin: 1.25rem 0 .5rem;
+      font-size: 1rem;
+    }
+
+    p { margin: .8rem 0 0; }
+
+    ul { margin: .8rem 0 0; padding-left: 1.3rem; }
+
+    li { margin: .45rem 0; }
+
+    a { color: var(--accent); }
+
+    .callout {
+      margin: 1.5rem 0 0;
+      padding: 1rem 1.15rem;
+      background: var(--accent-soft);
+      border-left: 3px solid var(--accent);
+      border-radius: 0 10px 10px 0;
+    }
+
+    .callout p { margin: 0; }
+
+    .callout p + p { margin-top: .5rem; }
+
+    .back {
+      margin-top: 2rem;
+      font-size: .9rem;
+    }
+
+    .back a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .back a:hover { color: var(--accent); }
+
+    .site-footer {
+      margin-top: 2.5rem;
+      padding: 1.5rem 0 3rem;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: .82rem;
+    }
+
+    .site-footer p { margin: .4rem 0 0; }
+
+    @media (min-width: 640px) {
+      .toc ol {
+        columns: 2;
+        column-gap: 2rem;
+      }
+
+      .toc li {
+        break-inside: avoid;
+        margin: .3rem 0;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+
+    @media print {
+      body {
+        background: #fff;
+        color: #000;
+        font-size: 11pt;
+      }
+
+      .site-header,
+      .lang-toggle,
+      .skip-link,
+      .back {
+        display: none !important;
+      }
+
+      main { padding-top: 0; }
+
+      article section { break-inside: avoid; }
+
+      a { color: #000; }
+    }
+
+    @media (max-width: 480px) {
+      .brand span { display: none; }
+    }
+  </style>
+</head>
+<body id="top">
+  <a class="skip-link" id="skip-link" href="#content">Ir para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="À Vista ou Parcelado" id="brand">
+        <img src="logo.png" width="32" height="32" alt="">
+        <span id="brand-name">À Vista ou Parcelado</span>
+      </a>
+
+      <div class="lang-toggle" id="lang-toggle" role="group" aria-label="Idioma / Language" hidden>
+        <button type="button" data-lang="pt" lang="pt-BR" aria-pressed="true">Português</button>
+        <button type="button" data-lang="en" lang="en" aria-pressed="false">English</button>
+        <button type="button" data-lang="es" lang="es" aria-pressed="false">Español</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="content" class="wrap">
+    <article id="terms-pt" lang="pt-BR">
+      <p class="eyebrow">À Vista ou Parcelado · Legal</p>
+      <h1>Termos de Uso</h1>
+      <p class="meta">Última atualização: 26 de dezembro de 2026 · Versão 1.0</p>
+
+      <p class="lead">Estes Termos de Uso (“Termos”) regem o uso do aplicativo Android À Vista ou Parcelado, também publicado como Cash or Installments e Al Contado o En Cuotas (o “App”), por Mauricio Montanha Junior (“nós”). Ao baixar, instalar ou usar o App, você concorda com estes Termos. Se não concordar, não use o App.</p>
+
+      <div class="callout">
+        <p><strong>Em resumo.</strong> O App faz contas para comparar formas de pagamento. Os resultados são estimativas, não recomendação financeira. O App não empresta dinheiro, não faz pagamentos e não acessa sua conta bancária.</p>
+        <p>A assinatura PRO é cobrada pelo Google Play e renova sozinha até você cancelar.</p>
+      </div>
+
+      <nav class="toc" aria-label="Índice">
+        <h2>Índice</h2>
+        <ol>
+          <li><a href="#pt-acceptance">Aceitação destes Termos</a></li>
+          <li><a href="#pt-about">Sobre o App</a></li>
+          <li><a href="#pt-estimates">Estimativas, não recomendação financeira</a></li>
+          <li><a href="#pt-eligibility">Elegibilidade</a></li>
+          <li><a href="#pt-licence">Licença de uso</a></li>
+          <li><a href="#pt-subscription">Versão gratuita e assinatura PRO</a></li>
+          <li><a href="#pt-ads">Anúncios</a></li>
+          <li><a href="#pt-coupons">Cupons e convites</a></li>
+          <li><a href="#pt-data">Seus dados e lembretes</a></li>
+          <li><a href="#pt-acceptable-use">Uso aceitável</a></li>
+          <li><a href="#pt-ip">Propriedade intelectual</a></li>
+          <li><a href="#pt-privacy">Privacidade</a></li>
+          <li><a href="#pt-third-parties">Serviços de terceiros</a></li>
+          <li><a href="#pt-updates">Atualizações e disponibilidade</a></li>
+          <li><a href="#pt-warranties">Isenção de garantias</a></li>
+          <li><a href="#pt-liability">Limitação de responsabilidade</a></li>
+          <li><a href="#pt-termination">Encerramento</a></li>
+          <li><a href="#pt-changes">Alterações destes Termos</a></li>
+          <li><a href="#pt-law">Lei aplicável e conflitos</a></li>
+          <li><a href="#pt-general">Disposições gerais</a></li>
+          <li><a href="#pt-contact">Contato</a></li>
+        </ol>
+      </nav>
+
+      <section id="pt-acceptance">
+        <h2>1. Aceitação destes Termos</h2>
+        <p>Ao baixar, instalar, acessar ou usar o App, você confirma que leu, entendeu e concorda com estes Termos. Se não concordar, desinstale o App.</p>
+        <p>Estes Termos valem para o App e suas atualizações. Eles não valem para serviços de terceiros, que têm termos próprios.</p>
+      </section>
+
+      <section id="pt-about">
+        <h2>2. Sobre o App</h2>
+        <p>O App ajuda a comparar o pagamento à vista com o parcelado, a comparar ofertas, a acompanhar parcelas e a estimar se compensa antecipá-las. Alguns recursos dependem do país, do idioma ou da versão instalada.</p>
+        <p>O App tem uma versão gratuita, com anúncios, e uma assinatura opcional (“PRO”). Ele é licenciado para você, não vendido.</p>
+      </section>
+
+      <section id="pt-estimates">
+        <h2>3. Estimativas, não recomendação financeira</h2>
+        <p>Os resultados são estimativas calculadas a partir dos valores que você digita e de premissas simplificadas, como taxas constantes. O valor real pode ser diferente por causa de impostos, tarifas, encargos, arredondamentos, variação das taxas ou condições do vendedor, do banco ou do cartão.</p>
+        <p>Taxas de referência, como CDI e poupança, podem ser obtidas de dados públicos do Banco Central do Brasil. Elas podem estar atrasadas, indisponíveis ou mudar, e rendimento passado não garante rendimento futuro. O App não é afiliado ao Banco Central nem aprovado por ele.</p>
+        <p>O App:</p>
+        <ul>
+          <li>não oferece consultoria financeira, de investimentos, jurídica ou tributária, nem recomenda produtos financeiros;</li>
+          <li>não concede empréstimos ou crédito e não intermedeia operações financeiras;</li>
+          <li>não faz pagamentos, não movimenta dinheiro e não acessa contas bancárias ou cartões; e</li>
+          <li>não converte moedas: a escolha da moeda muda apenas a forma de exibir os valores.</li>
+        </ul>
+        <p>Confira as condições com o vendedor ou a instituição financeira antes de decidir. A decisão de compra, pagamento ou investimento é sua.</p>
+      </section>
+
+      <section id="pt-eligibility">
+        <h2>4. Elegibilidade</h2>
+        <p>Você deve ter idade suficiente para celebrar um acordo vinculante no seu país. Se for menor de idade, use o App somente com a permissão e a supervisão de um pai, mãe ou responsável legal, que concorda com estes Termos em seu nome.</p>
+        <p>Assinaturas devem ser feitas ou autorizadas pelo titular da conta do Google Play.</p>
+      </section>
+
+      <section id="pt-licence">
+        <h2>5. Licença de uso</h2>
+        <p>Sujeito a estes Termos, concedemos a você uma licença limitada, pessoal, não exclusiva, não transferível, não sublicenciável e revogável para instalar e usar o App, de acordo com as regras do Google Play. Você pode guardar e compartilhar as imagens, os relatórios e as planilhas que gerar com seus próprios dados.</p>
+        <p>Exceto quando a lei permitir, você não pode:</p>
+        <ul>
+          <li>copiar, modificar, distribuir, vender, alugar ou sublicenciar o App;</li>
+          <li>fazer engenharia reversa, descompilar ou criar obras derivadas do App;</li>
+          <li>remover avisos de direitos autorais ou de marca; ou</li>
+          <li>contornar medidas técnicas de proteção ou controle de acesso.</li>
+        </ul>
+        <p>Os direitos não concedidos expressamente são reservados.</p>
+      </section>
+
+      <section id="pt-subscription">
+        <h2>6. Versão gratuita e assinatura PRO</h2>
+        <p>A versão gratuita tem limites de uso em alguns recursos. O PRO amplia ou libera recursos e remove os anúncios. Os benefícios vigentes aparecem na tela da assinatura, dentro do App, antes da compra.</p>
+        <ul>
+          <li><strong>Cobrança.</strong> A assinatura é cobrada pelo Google Play, na forma de pagamento da sua conta. O preço, os impostos e o período aparecem antes da confirmação. Não recebemos os dados completos do seu cartão.</li>
+          <li><strong>Renovação automática.</strong> A assinatura renova ao fim de cada período, pelo preço vigente, até você cancelar.</li>
+          <li><strong>Cancelamento.</strong> Você pode cancelar quando quiser em <a href="https://play.google.com/store/account/subscriptions" rel="noopener noreferrer">Pagamentos e assinaturas, no Google Play</a>. O PRO continua ativo até o fim do período já pago. Desinstalar o App ou excluir seus dados não cancela a assinatura.</li>
+          <li><strong>Teste grátis.</strong> Se houver um teste grátis, a duração e a data da primeira cobrança aparecem na oferta. Cancele antes do fim do teste para não ser cobrado. O Google Play define quem pode recebê-lo.</li>
+          <li><strong>Mudança de preço.</strong> Os preços podem mudar. O Google Play avisa quem já assina e, quando exigido, pede sua concordância antes de cobrar o novo valor.</li>
+          <li><strong>Fim do PRO.</strong> O que você cadastrou não é apagado, mas os limites da versão gratuita e os anúncios voltam a valer.</li>
+          <li><strong>Restauração.</strong> Em outro aparelho, use a mesma conta do Google Play e a opção de restaurar compra.</li>
+        </ul>
+        <p>Pedidos de reembolso são feitos pelo Google Play, conforme as políticas dele. Nada nestes Termos limita seus direitos obrigatórios de consumidor, incluindo o direito de arrependimento quando aplicável. Se tiver dificuldade, fale conosco.</p>
+      </section>
+
+      <section id="pt-ads">
+        <h2>7. Anúncios</h2>
+        <p>A versão gratuita exibe anúncios fornecidos pelo Google AdMob. Alguns recursos podem ser liberados quando você escolhe assistir a um anúncio; se preferir não assistir, siga sem aquele recurso.</p>
+        <p>Os anúncios são de terceiros. Não controlamos nem endossamos os produtos, serviços ou sites anunciados, inclusive ofertas de crédito ou investimento. Você pode gerenciar o identificador de publicidade nas configurações do aparelho.</p>
+      </section>
+
+      <section id="pt-coupons">
+        <h2>8. Cupons e convites</h2>
+        <p>O programa de cupons é opcional e exige conectar uma conta Google. Um cupom libera, por alguns dias, ferramentas do PRO. Ele não é a assinatura PRO, e os anúncios continuam aparecendo.</p>
+        <ul>
+          <li>As quantidades de dias e as regras completas aparecem na tela de regras do programa, dentro do App, e fazem parte destes Termos.</li>
+          <li>Cada conta pode resgatar um cupom, e não é possível resgatar o próprio código.</li>
+          <li>O prazo conta em dias corridos e não para se você desconectar a conta.</li>
+          <li>Cupons não têm valor em dinheiro e não podem ser vendidos, trocados nem reembolsados.</li>
+          <li>São proibidos contas falsas, resgates automatizados, spam e divulgação enganosa.</li>
+        </ul>
+        <p>Podemos desativar códigos, remover dias e bloquear o acesso ao programa quando houver indício razoável de abuso. O programa pode mudar ou terminar; nesse caso, avisaremos no App. Isso não afeta uma assinatura paga.</p>
+      </section>
+
+      <section id="pt-data">
+        <h2>9. Seus dados e lembretes</h2>
+        <p>Os valores, as compras e as preferências que você registra ficam no seu aparelho. Nós não temos uma cópia deles. Desinstalar o App, limpar seus dados, trocar de aparelho ou uma falha pode apagá-los, e podemos não conseguir recuperá-los. O backup do Android, se ativado, segue as configurações da sua conta Google.</p>
+        <p>Os lembretes de vencimento são uma ajuda, não uma garantia. Eles podem atrasar ou não aparecer por causa de permissões, economia de bateria, aparelho desligado ou dados incorretos. Você continua responsável por conferir as datas e pagar em dia.</p>
+      </section>
+
+      <section id="pt-acceptable-use">
+        <h2>10. Uso aceitável</h2>
+        <p>Você concorda em não:</p>
+        <ul>
+          <li>violar leis ou direitos de terceiros;</li>
+          <li>usar o App para enganar alguém, por exemplo apresentando uma estimativa como proposta oficial de um banco ou loja;</li>
+          <li>burlar o pagamento do PRO, os anúncios, o programa de cupons ou medidas de proteção;</li>
+          <li>interferir em servidores ou redes, ou introduzir código malicioso; ou</li>
+          <li>distribuir versões modificadas do App.</li>
+        </ul>
+      </section>
+
+      <section id="pt-ip">
+        <h2>11. Propriedade intelectual</h2>
+        <p>O App e seu conteúdo, incluindo código, textos, design, ícones e marcas, pertencem a nós ou aos nossos licenciantes e são protegidos por lei. Os valores que você digita continuam seus.</p>
+        <p>Softwares e fontes de terceiros são usados sob suas próprias licenças. Se você enviar sugestões, podemos usá-las para melhorar o App, sem compensação. Não envie informações confidenciais.</p>
+      </section>
+
+      <section id="pt-privacy">
+        <h2>12. Privacidade</h2>
+        <p>A <a href="privacy-policy.html">Política de Privacidade</a> explica quais dados são tratados, por quais serviços e como exercer seus direitos. Para excluir os dados do programa de cupons, veja <a href="account-deletion.html">Exclusão de conta e dados</a>.</p>
+      </section>
+
+      <section id="pt-third-parties">
+        <h2>13. Serviços de terceiros</h2>
+        <p>O App é distribuído pelo Google Play, e seu uso também está sujeito aos <a href="https://play.google.com/about/play-terms/" rel="noopener noreferrer">Termos de Serviço do Google Play</a>. O App usa serviços do Google (Google Play, AdMob e Firebase) e dados públicos do Banco Central do Brasil.</p>
+        <p>Esses serviços têm termos próprios e podem mudar ou ficar indisponíveis. Não respondemos por serviços de terceiros que não controlamos, salvo quando a lei exigir.</p>
+      </section>
+
+      <section id="pt-updates">
+        <h2>14. Atualizações e disponibilidade</h2>
+        <p>Podemos lançar atualizações, corrigir erros e mudar ou descontinuar recursos. Não garantimos que o App funcione sem interrupções ou em todos os aparelhos e versões do Android. Custos de internet são por sua conta.</p>
+        <p>Se um recurso pago essencial for encerrado durante um período já pago, seus direitos previstos em lei e nas políticas do Google Play continuam valendo.</p>
+      </section>
+
+      <section id="pt-warranties">
+        <h2>15. Isenção de garantias</h2>
+        <p>Na máxima extensão permitida por lei, o App é fornecido “no estado em que se encontra” e “conforme disponível”, sem garantia de exatidão, de adequação a uma finalidade específica ou de funcionamento sem erros.</p>
+        <p>Nada nestes Termos exclui garantias ou direitos que a lei não permite excluir, incluindo os do Código de Defesa do Consumidor (Lei nº 8.078/1990).</p>
+      </section>
+
+      <section id="pt-liability">
+        <h2>16. Limitação de responsabilidade</h2>
+        <p>Na máxima extensão permitida por lei, não respondemos por danos indiretos ou lucros cessantes, nem por juros, multas ou perdas resultantes de decisões tomadas com base nas estimativas, de dados digitados incorretamente ou de lembretes não recebidos.</p>
+        <p>Na mesma extensão, nossa responsabilidade total relacionada ao App não passa do maior valor entre (a) o que você pagou pelo App nos 12 meses anteriores ao fato e (b) USD 10 ou o equivalente em moeda local.</p>
+        <p>Essas limitações não se aplicam a dolo, culpa grave, danos pessoais ou qualquer responsabilidade que a lei, inclusive a de defesa do consumidor, não permita limitar.</p>
+      </section>
+
+      <section id="pt-termination">
+        <h2>17. Encerramento</h2>
+        <p>Você pode encerrar estes Termos a qualquer momento desinstalando o App. Se tiver uma assinatura, cancele-a também no Google Play.</p>
+        <p>Podemos encerrar sua licença se você descumprir estes Termos de forma relevante ou se a lei exigir. Quando razoável, avisaremos antes. As seções que, por sua natureza, devem continuar valendo permanecem em vigor.</p>
+      </section>
+
+      <section id="pt-changes">
+        <h2>18. Alterações destes Termos</h2>
+        <p>Podemos atualizar estes Termos para refletir mudanças no App, na lei ou em serviços de terceiros. A nova versão será publicada nesta página, com nova data. Se a mudança afetar seus direitos de forma relevante, tomaremos medidas razoáveis para avisar no App ou nesta página antes que ela entre em vigor.</p>
+        <p>Continuar usando o App depois dessa data significa aceitar os novos Termos. Se não concordar, pare de usar o App e cancele a assinatura, se houver.</p>
+      </section>
+
+      <section id="pt-law">
+        <h2>19. Lei aplicável e conflitos</h2>
+        <p>Estes Termos são regidos pelas leis do Brasil. Se você é consumidor, também se beneficia das normas obrigatórias do país onde mora.</p>
+        <p>Antes de iniciar um processo, escreva para <a href="mailto:montanhajr.dev@gmail.com">montanhajr.dev@gmail.com</a> para tentarmos resolver de forma amigável. Isso não é obrigatório nem limita seu direito de recorrer aos órgãos de defesa do consumidor ou aos tribunais do seu domicílio.</p>
+      </section>
+
+      <section id="pt-general">
+        <h2>20. Disposições gerais</h2>
+        <ul>
+          <li><strong>Acordo integral.</strong> Estes Termos, as regras do programa de cupons e os termos do Google Play formam o acordo sobre o App.</li>
+          <li><strong>Independência das cláusulas.</strong> Se uma parte for inválida, as demais continuam valendo.</li>
+          <li><strong>Renúncia.</strong> Não exigir uma regra em um momento não significa abrir mão dela.</li>
+          <li><strong>Cessão.</strong> Você não pode transferir estes Termos sem nosso consentimento. Podemos transferi-los a quem assumir o App, preservando seus direitos.</li>
+          <li><strong>Idioma.</strong> Estes Termos estão em português, inglês e espanhol. Se houver diferença, vale a versão em português, salvo quando a lei de defesa do consumidor do seu país der preferência ao seu idioma.</li>
+        </ul>
+      </section>
+
+      <section id="pt-contact">
+        <h2>21. Contato</h2>
+        <p>Dúvidas sobre estes Termos ou sobre o App:<br>Mauricio Montanha Junior<br><a href="mailto:montanhajr.dev@gmail.com">montanhajr.dev@gmail.com</a></p>
+        <p>Buscamos responder em prazo razoável, normalmente em até 30 dias.</p>
+      </section>
+
+      <p class="back"><a href="#top">Voltar ao topo ↑</a></p>
+    </article>
+
+    <article id="terms-en" lang="en" hidden>
+      <p class="eyebrow">Cash or Installments · Legal</p>
+      <h1>Terms of Use</h1>
+      <p class="meta">Last updated: December 26, 2026 · Version 1.0</p>
+
+      <p class="lead">These Terms of Use (“Terms”) govern your use of the Android application Cash or Installments, also published as À Vista ou Parcelado and Al Contado o En Cuotas (the “App”), by Mauricio Montanha Junior (“we”, “us”). By downloading, installing or using the App, you agree to these Terms. If you do not agree, do not use the App.</p>
+
+      <div class="callout">
+        <p><strong>In short.</strong> The App does the maths to compare ways of paying. Results are estimates, not financial advice. The App does not lend money, make payments or access your bank account.</p>
+        <p>The PRO subscription is billed by Google Play and renews automatically until you cancel.</p>
+      </div>
+
+      <nav class="toc" aria-label="Contents">
+        <h2>Contents</h2>
+        <ol>
+          <li><a href="#en-acceptance">Acceptance of these Terms</a></li>
+          <li><a href="#en-about">About the App</a></li>
+          <li><a href="#en-estimates">Estimates, not financial advice</a></li>
+          <li><a href="#en-eligibility">Eligibility</a></li>
+          <li><a href="#en-licence">Licence to use the App</a></li>
+          <li><a href="#en-subscription">Free version and PRO subscription</a></li>
+          <li><a href="#en-ads">Ads</a></li>
+          <li><a href="#en-coupons">Coupons and invitations</a></li>
+          <li><a href="#en-data">Your data and reminders</a></li>
+          <li><a href="#en-acceptable-use">Acceptable use</a></li>
+          <li><a href="#en-ip">Intellectual property</a></li>
+          <li><a href="#en-privacy">Privacy</a></li>
+          <li><a href="#en-third-parties">Third-party services</a></li>
+          <li><a href="#en-updates">Updates and availability</a></li>
+          <li><a href="#en-warranties">Disclaimer of warranties</a></li>
+          <li><a href="#en-liability">Limitation of liability</a></li>
+          <li><a href="#en-termination">Termination</a></li>
+          <li><a href="#en-changes">Changes to these Terms</a></li>
+          <li><a href="#en-law">Governing law and disputes</a></li>
+          <li><a href="#en-general">General provisions</a></li>
+          <li><a href="#en-contact">Contact</a></li>
+        </ol>
+      </nav>
+
+      <section id="en-acceptance">
+        <h2>1. Acceptance of these Terms</h2>
+        <p>By downloading, installing, accessing or using the App, you confirm that you have read, understood and agree to these Terms. If you do not agree, uninstall the App.</p>
+        <p>These Terms apply to the App and its updates. They do not apply to third-party services, which have their own terms.</p>
+      </section>
+
+      <section id="en-about">
+        <h2>2. About the App</h2>
+        <p>The App helps you compare paying upfront with paying in installments, compare offers, track installments and estimate whether paying them off early is worth it. Some features depend on your country, language or installed version.</p>
+        <p>The App has a free version, supported by ads, and an optional subscription (“PRO”). It is licensed to you, not sold.</p>
+      </section>
+
+      <section id="en-estimates">
+        <h2>3. Estimates, not financial advice</h2>
+        <p>Results are estimates calculated from the values you enter and from simplified assumptions, such as constant rates. Actual amounts may differ because of taxes, fees, charges, rounding, rate changes or the terms set by the seller, bank or card issuer.</p>
+        <p>Reference rates, such as Brazil’s CDI and savings rates, may come from public data published by the Central Bank of Brazil. They may be delayed, unavailable or change, and past returns do not guarantee future returns. The App is not affiliated with or endorsed by the Central Bank of Brazil.</p>
+        <p>The App:</p>
+        <ul>
+          <li>does not provide financial, investment, legal or tax advice, or recommend financial products;</li>
+          <li>does not grant loans or credit and does not broker financial transactions;</li>
+          <li>does not make payments, move money or access bank accounts or cards; and</li>
+          <li>does not convert currencies: choosing a currency only changes how amounts are displayed.</li>
+        </ul>
+        <p>Check the terms with the seller or financial institution before deciding. Any decision to buy, pay or invest is yours.</p>
+      </section>
+
+      <section id="en-eligibility">
+        <h2>4. Eligibility</h2>
+        <p>You must be old enough to enter into a binding agreement in your country. If you are a minor, use the App only with the permission and supervision of a parent or legal guardian who agrees to these Terms on your behalf.</p>
+        <p>Subscriptions must be made or authorised by the holder of the Google Play account.</p>
+      </section>
+
+      <section id="en-licence">
+        <h2>5. Licence to use the App</h2>
+        <p>Subject to these Terms, we grant you a limited, personal, non-exclusive, non-transferable, non-sublicensable and revocable licence to install and use the App in line with Google Play’s rules. You may keep and share the images, reports and spreadsheets you generate from your own data.</p>
+        <p>Except where the law allows it, you may not:</p>
+        <ul>
+          <li>copy, modify, distribute, sell, rent or sublicense the App;</li>
+          <li>reverse engineer, decompile or create derivative works of the App;</li>
+          <li>remove copyright or trademark notices; or</li>
+          <li>bypass technical protection or access-control measures.</li>
+        </ul>
+        <p>All rights not expressly granted are reserved.</p>
+      </section>
+
+      <section id="en-subscription">
+        <h2>6. Free version and PRO subscription</h2>
+        <p>The free version limits the use of some features. PRO extends or unlocks features and removes ads. Current benefits are shown on the subscription screen in the App before you buy.</p>
+        <ul>
+          <li><strong>Billing.</strong> The subscription is billed by Google Play to your account’s payment method. The price, taxes and billing period are shown before you confirm. We do not receive your full card details.</li>
+          <li><strong>Automatic renewal.</strong> The subscription renews at the end of each period, at the price then in effect, until you cancel.</li>
+          <li><strong>Cancellation.</strong> You can cancel at any time under <a href="https://play.google.com/store/account/subscriptions" rel="noopener noreferrer">Payments and subscriptions in Google Play</a>. PRO stays active until the end of the period already paid for. Uninstalling the App or deleting your data does not cancel the subscription.</li>
+          <li><strong>Free trial.</strong> If a free trial is offered, its length and the date of the first charge are shown in the offer. Cancel before the trial ends to avoid being charged. Google Play determines who is eligible.</li>
+          <li><strong>Price changes.</strong> Prices may change. Google Play notifies existing subscribers and, where required, asks for your agreement before charging the new price.</li>
+          <li><strong>When PRO ends.</strong> What you have saved is not deleted, but the limits of the free version and ads apply again.</li>
+          <li><strong>Restoring.</strong> On another device, use the same Google Play account and the restore purchase option.</li>
+        </ul>
+        <p>Refund requests are made through Google Play under its policies. Nothing in these Terms limits your mandatory consumer rights, including any right of withdrawal that applies to you. If you have trouble, contact us.</p>
+      </section>
+
+      <section id="en-ads">
+        <h2>7. Ads</h2>
+        <p>The free version shows ads served by Google AdMob. Some features may be unlocked when you choose to watch an ad; if you prefer not to, you can carry on without that feature.</p>
+        <p>Ads come from third parties. We do not control or endorse the advertised products, services or websites, including credit or investment offers. You can manage your advertising identifier in your device settings.</p>
+      </section>
+
+      <section id="en-coupons">
+        <h2>8. Coupons and invitations</h2>
+        <p>The coupon programme is optional and requires connecting a Google account. A coupon unlocks PRO tools for a few days. It is not the PRO subscription, and ads keep showing.</p>
+        <ul>
+          <li>The number of days and the full rules are shown on the programme rules screen in the App and form part of these Terms.</li>
+          <li>Each account can redeem one coupon, and you cannot redeem your own code.</li>
+          <li>The period runs in calendar days and does not pause if you disconnect your account.</li>
+          <li>Coupons have no cash value and cannot be sold, exchanged or refunded.</li>
+          <li>Fake accounts, automated redemptions, spam and misleading promotion are prohibited.</li>
+        </ul>
+        <p>We may deactivate codes, remove days and block access to the programme where there are reasonable signs of abuse. The programme may change or end; if so, we will say so in the App. This does not affect a paid subscription.</p>
+      </section>
+
+      <section id="en-data">
+        <h2>9. Your data and reminders</h2>
+        <p>The amounts, purchases and preferences you record are kept on your device. We do not have a copy of them. Uninstalling the App, clearing its data, changing devices or a malfunction may erase them, and we may not be able to recover them. Android backup, if enabled, follows your Google account settings.</p>
+        <p>Due-date reminders are a convenience, not a guarantee. They may be late or not appear because of permissions, battery saving, a device that is switched off or incorrect data. You remain responsible for checking dates and paying on time.</p>
+      </section>
+
+      <section id="en-acceptable-use">
+        <h2>10. Acceptable use</h2>
+        <p>You agree not to:</p>
+        <ul>
+          <li>break the law or infringe the rights of others;</li>
+          <li>use the App to mislead anyone, for example by presenting an estimate as an official offer from a bank or store;</li>
+          <li>bypass payment for PRO, ads, the coupon programme or protection measures;</li>
+          <li>interfere with servers or networks, or introduce malicious code; or</li>
+          <li>distribute modified versions of the App.</li>
+        </ul>
+      </section>
+
+      <section id="en-ip">
+        <h2>11. Intellectual property</h2>
+        <p>The App and its content, including code, text, design, icons and trademarks, belong to us or our licensors and are protected by law. The values you enter remain yours.</p>
+        <p>Third-party software and fonts are used under their own licences. If you send suggestions, we may use them to improve the App without compensation. Do not send confidential information.</p>
+      </section>
+
+      <section id="en-privacy">
+        <h2>12. Privacy</h2>
+        <p>The <a href="privacy-policy.html">Privacy Policy</a> explains what data is processed, by which services, and how to exercise your rights. To delete coupon programme data, see <a href="account-deletion.html">Account and data deletion</a>.</p>
+      </section>
+
+      <section id="en-third-parties">
+        <h2>13. Third-party services</h2>
+        <p>The App is distributed through Google Play, and your use is also subject to the <a href="https://play.google.com/about/play-terms/" rel="noopener noreferrer">Google Play Terms of Service</a>. The App uses Google services (Google Play, AdMob and Firebase) and public data from the Central Bank of Brazil.</p>
+        <p>These services have their own terms and may change or become unavailable. We are not responsible for third-party services we do not control, except where the law requires it.</p>
+      </section>
+
+      <section id="en-updates">
+        <h2>14. Updates and availability</h2>
+        <p>We may release updates, fix errors and change or discontinue features. We do not guarantee that the App will work without interruption or on every device and Android version. Internet costs are your responsibility.</p>
+        <p>If an essential paid feature is discontinued during a period you have already paid for, your rights under the law and Google Play policies continue to apply.</p>
+      </section>
+
+      <section id="en-warranties">
+        <h2>15. Disclaimer of warranties</h2>
+        <p>To the fullest extent permitted by law, the App is provided “as is” and “as available”, with no warranty of accuracy, fitness for a particular purpose or error-free operation.</p>
+        <p>Nothing in these Terms excludes warranties or rights that cannot be excluded by law, including those under the Brazilian Consumer Protection Code (Law No. 8,078/1990).</p>
+      </section>
+
+      <section id="en-liability">
+        <h2>16. Limitation of liability</h2>
+        <p>To the fullest extent permitted by law, we are not liable for indirect damages or lost profits, or for interest, penalties or losses resulting from decisions based on the estimates, from incorrectly entered data or from reminders not received.</p>
+        <p>To the same extent, our total liability relating to the App will not exceed the greater of (a) what you paid for the App in the 12 months before the event and (b) USD 10 or the equivalent in local currency.</p>
+        <p>These limits do not apply to wilful misconduct, gross negligence, personal injury or any liability that the law, including consumer protection law, does not allow to be limited.</p>
+      </section>
+
+      <section id="en-termination">
+        <h2>17. Termination</h2>
+        <p>You can end these Terms at any time by uninstalling the App. If you have a subscription, also cancel it in Google Play.</p>
+        <p>We may end your licence if you materially breach these Terms or if the law requires it. Where reasonable, we will notify you first. Sections that by their nature should continue remain in force.</p>
+      </section>
+
+      <section id="en-changes">
+        <h2>18. Changes to these Terms</h2>
+        <p>We may update these Terms to reflect changes in the App, the law or third-party services. The new version will be published on this page with a new date. If a change materially affects your rights, we will take reasonable steps to notify you in the App or on this page before it takes effect.</p>
+        <p>Continuing to use the App after that date means you accept the new Terms. If you do not agree, stop using the App and cancel your subscription, if you have one.</p>
+      </section>
+
+      <section id="en-law">
+        <h2>19. Governing law and disputes</h2>
+        <p>These Terms are governed by the laws of Brazil. If you are a consumer, you also benefit from the mandatory rules of the country where you live.</p>
+        <p>Before starting legal proceedings, write to <a href="mailto:montanhajr.dev@gmail.com">montanhajr.dev@gmail.com</a> so we can try to resolve the matter amicably. This is not mandatory and does not limit your right to go to consumer protection bodies or the courts where you live.</p>
+      </section>
+
+      <section id="en-general">
+        <h2>20. General provisions</h2>
+        <ul>
+          <li><strong>Entire agreement.</strong> These Terms, the coupon programme rules and the Google Play terms make up the agreement about the App.</li>
+          <li><strong>Severability.</strong> If one part is invalid, the rest remains in force.</li>
+          <li><strong>Waiver.</strong> Not enforcing a rule at one time does not mean giving it up.</li>
+          <li><strong>Assignment.</strong> You may not transfer these Terms without our consent. We may transfer them to whoever takes over the App, preserving your rights.</li>
+          <li><strong>Language.</strong> These Terms are available in Portuguese, English and Spanish. If they differ, the Portuguese version applies, unless consumer law in your country gives preference to your language.</li>
+        </ul>
+      </section>
+
+      <section id="en-contact">
+        <h2>21. Contact</h2>
+        <p>Questions about these Terms or the App:<br>Mauricio Montanha Junior<br><a href="mailto:montanhajr.dev@gmail.com">montanhajr.dev@gmail.com</a></p>
+        <p>We aim to reply within a reasonable time, normally within 30 days.</p>
+      </section>
+
+      <p class="back"><a href="#top">Back to top ↑</a></p>
+    </article>
+
+    <article id="terms-es" lang="es" hidden>
+      <p class="eyebrow">Al Contado o En Cuotas · Legal</p>
+      <h1>Términos de Uso</h1>
+      <p class="meta">Última actualización: 26 de diciembre de 2026 · Versión 1.0</p>
+
+      <p class="lead">Estos Términos de Uso (“Términos”) rigen el uso de la aplicación para Android Al Contado o En Cuotas, también publicada como À Vista ou Parcelado y Cash or Installments (la “App”), por Mauricio Montanha Junior (“nosotros”). Al descargar, instalar o usar la App, aceptas estos Términos. Si no estás de acuerdo, no uses la App.</p>
+
+      <div class="callout">
+        <p><strong>En resumen.</strong> La App hace cuentas para comparar formas de pago. Los resultados son estimaciones, no asesoramiento financiero. La App no presta dinero, no hace pagos y no accede a tu cuenta bancaria.</p>
+        <p>La suscripción PRO la cobra Google Play y se renueva automáticamente hasta que la canceles.</p>
+      </div>
+
+      <nav class="toc" aria-label="Índice">
+        <h2>Índice</h2>
+        <ol>
+          <li><a href="#es-acceptance">Aceptación de estos Términos</a></li>
+          <li><a href="#es-about">Sobre la App</a></li>
+          <li><a href="#es-estimates">Estimaciones, no asesoramiento financiero</a></li>
+          <li><a href="#es-eligibility">Requisitos de edad</a></li>
+          <li><a href="#es-licence">Licencia de uso</a></li>
+          <li><a href="#es-subscription">Versión gratuita y suscripción PRO</a></li>
+          <li><a href="#es-ads">Anuncios</a></li>
+          <li><a href="#es-coupons">Cupones e invitaciones</a></li>
+          <li><a href="#es-data">Tus datos y recordatorios</a></li>
+          <li><a href="#es-acceptable-use">Uso aceptable</a></li>
+          <li><a href="#es-ip">Propiedad intelectual</a></li>
+          <li><a href="#es-privacy">Privacidad</a></li>
+          <li><a href="#es-third-parties">Servicios de terceros</a></li>
+          <li><a href="#es-updates">Actualizaciones y disponibilidad</a></li>
+          <li><a href="#es-warranties">Exclusión de garantías</a></li>
+          <li><a href="#es-liability">Limitación de responsabilidad</a></li>
+          <li><a href="#es-termination">Terminación</a></li>
+          <li><a href="#es-changes">Cambios en estos Términos</a></li>
+          <li><a href="#es-law">Ley aplicable y conflictos</a></li>
+          <li><a href="#es-general">Disposiciones generales</a></li>
+          <li><a href="#es-contact">Contacto</a></li>
+        </ol>
+      </nav>
+
+      <section id="es-acceptance">
+        <h2>1. Aceptación de estos Términos</h2>
+        <p>Al descargar, instalar, acceder o usar la App, confirmas que leíste, entendiste y aceptas estos Términos. Si no estás de acuerdo, desinstala la App.</p>
+        <p>Estos Términos se aplican a la App y sus actualizaciones. No se aplican a servicios de terceros, que tienen sus propios términos.</p>
+      </section>
+
+      <section id="es-about">
+        <h2>2. Sobre la App</h2>
+        <p>La App ayuda a comparar el pago al contado con el pago en cuotas, a comparar ofertas, a seguir tus cuotas y a estimar si conviene adelantarlas. Algunas funciones dependen del país, el idioma o la versión instalada.</p>
+        <p>La App tiene una versión gratuita, con anuncios, y una suscripción opcional (“PRO”). Se te otorga una licencia de uso; no se te vende.</p>
+      </section>
+
+      <section id="es-estimates">
+        <h2>3. Estimaciones, no asesoramiento financiero</h2>
+        <p>Los resultados son estimaciones calculadas con los valores que ingresas y con supuestos simplificados, como tasas constantes. El monto real puede ser distinto por impuestos, comisiones, cargos, redondeos, cambios en las tasas o condiciones del vendedor, del banco o de la tarjeta.</p>
+        <p>Las tasas de referencia, como el CDI y el ahorro de Brasil, pueden provenir de datos públicos del Banco Central de Brasil. Pueden estar atrasadas, no estar disponibles o cambiar, y los rendimientos pasados no garantizan rendimientos futuros. La App no está afiliada al Banco Central de Brasil ni cuenta con su aval.</p>
+        <p>La App:</p>
+        <ul>
+          <li>no ofrece asesoramiento financiero, de inversiones, legal o fiscal, ni recomienda productos financieros;</li>
+          <li>no otorga préstamos ni créditos y no intermedia operaciones financieras;</li>
+          <li>no hace pagos, no mueve dinero y no accede a cuentas bancarias ni tarjetas; y</li>
+          <li>no convierte monedas: elegir una moneda solo cambia la forma de mostrar los valores.</li>
+        </ul>
+        <p>Confirma las condiciones con el vendedor o la entidad financiera antes de decidir. La decisión de comprar, pagar o invertir es tuya.</p>
+      </section>
+
+      <section id="es-eligibility">
+        <h2>4. Requisitos de edad</h2>
+        <p>Debes tener edad suficiente para celebrar un acuerdo vinculante en tu país. Si eres menor de edad, usa la App solo con el permiso y la supervisión de tu madre, padre o tutor legal, que acepta estos Términos en tu nombre.</p>
+        <p>Las suscripciones deben ser realizadas o autorizadas por el titular de la cuenta de Google Play.</p>
+      </section>
+
+      <section id="es-licence">
+        <h2>5. Licencia de uso</h2>
+        <p>Sujeto a estos Términos, te otorgamos una licencia limitada, personal, no exclusiva, intransferible, no sublicenciable y revocable para instalar y usar la App según las reglas de Google Play. Puedes guardar y compartir las imágenes, los informes y las planillas que generes con tus propios datos.</p>
+        <p>Salvo cuando la ley lo permita, no puedes:</p>
+        <ul>
+          <li>copiar, modificar, distribuir, vender, alquilar o sublicenciar la App;</li>
+          <li>hacer ingeniería inversa, descompilar o crear obras derivadas de la App;</li>
+          <li>quitar avisos de derechos de autor o de marca; ni</li>
+          <li>eludir medidas técnicas de protección o control de acceso.</li>
+        </ul>
+        <p>Los derechos no otorgados expresamente quedan reservados.</p>
+      </section>
+
+      <section id="es-subscription">
+        <h2>6. Versión gratuita y suscripción PRO</h2>
+        <p>La versión gratuita limita el uso de algunas funciones. PRO amplía o desbloquea funciones y quita los anuncios. Los beneficios vigentes aparecen en la pantalla de suscripción de la App antes de comprar.</p>
+        <ul>
+          <li><strong>Cobro.</strong> La suscripción la cobra Google Play en el medio de pago de tu cuenta. El precio, los impuestos y el período aparecen antes de confirmar. No recibimos los datos completos de tu tarjeta.</li>
+          <li><strong>Renovación automática.</strong> La suscripción se renueva al final de cada período, al precio vigente, hasta que la canceles.</li>
+          <li><strong>Cancelación.</strong> Puedes cancelar cuando quieras en <a href="https://play.google.com/store/account/subscriptions" rel="noopener noreferrer">Pagos y suscripciones, en Google Play</a>. PRO sigue activo hasta el final del período ya pagado. Desinstalar la App o borrar tus datos no cancela la suscripción.</li>
+          <li><strong>Prueba gratis.</strong> Si hay una prueba gratis, su duración y la fecha del primer cobro aparecen en la oferta. Cancela antes de que termine para que no se te cobre. Google Play define quién puede recibirla.</li>
+          <li><strong>Cambios de precio.</strong> Los precios pueden cambiar. Google Play avisa a quienes ya están suscritos y, cuando se exige, pide tu aceptación antes de cobrar el nuevo valor.</li>
+          <li><strong>Fin de PRO.</strong> Lo que registraste no se borra, pero vuelven a aplicarse los límites de la versión gratuita y los anuncios.</li>
+          <li><strong>Restauración.</strong> En otro dispositivo, usa la misma cuenta de Google Play y la opción de restaurar compra.</li>
+        </ul>
+        <p>Los reembolsos se piden a través de Google Play, según sus políticas. Nada en estos Términos limita tus derechos obligatorios como consumidor, incluido el derecho de desistimiento cuando corresponda. Si tienes dificultades, escríbenos.</p>
+      </section>
+
+      <section id="es-ads">
+        <h2>7. Anuncios</h2>
+        <p>La versión gratuita muestra anuncios de Google AdMob. Algunas funciones pueden desbloquearse cuando eliges ver un anuncio; si prefieres no verlo, puedes seguir sin esa función.</p>
+        <p>Los anuncios son de terceros. No controlamos ni avalamos los productos, servicios o sitios anunciados, incluidas las ofertas de crédito o inversión. Puedes administrar el identificador de publicidad en los ajustes del dispositivo.</p>
+      </section>
+
+      <section id="es-coupons">
+        <h2>8. Cupones e invitaciones</h2>
+        <p>El programa de cupones es opcional y requiere conectar una cuenta de Google. Un cupón desbloquea herramientas de PRO por algunos días. No es la suscripción PRO, y los anuncios siguen apareciendo.</p>
+        <ul>
+          <li>La cantidad de días y las reglas completas aparecen en la pantalla de reglas del programa, en la App, y forman parte de estos Términos.</li>
+          <li>Cada cuenta puede canjear un cupón, y no puedes canjear tu propio código.</li>
+          <li>El plazo corre en días corridos y no se detiene si desconectas la cuenta.</li>
+          <li>Los cupones no tienen valor en dinero y no pueden venderse, cambiarse ni reembolsarse.</li>
+          <li>Se prohíben las cuentas falsas, los canjes automatizados, el spam y la promoción engañosa.</li>
+        </ul>
+        <p>Podemos desactivar códigos, quitar días y bloquear el acceso al programa cuando haya indicios razonables de abuso. El programa puede cambiar o terminar; en ese caso, avisaremos en la App. Esto no afecta una suscripción pagada.</p>
+      </section>
+
+      <section id="es-data">
+        <h2>9. Tus datos y recordatorios</h2>
+        <p>Los valores, las compras y las preferencias que registras quedan en tu dispositivo. No tenemos una copia. Desinstalar la App, borrar sus datos, cambiar de dispositivo o una falla puede eliminarlos, y es posible que no podamos recuperarlos. La copia de seguridad de Android, si está activada, sigue los ajustes de tu cuenta de Google.</p>
+        <p>Los recordatorios de vencimiento son una ayuda, no una garantía. Pueden llegar tarde o no aparecer por permisos, ahorro de batería, un dispositivo apagado o datos incorrectos. Sigues siendo responsable de revisar las fechas y pagar a tiempo.</p>
+      </section>
+
+      <section id="es-acceptable-use">
+        <h2>10. Uso aceptable</h2>
+        <p>Aceptas no:</p>
+        <ul>
+          <li>infringir leyes o derechos de terceros;</li>
+          <li>usar la App para engañar a alguien, por ejemplo presentando una estimación como oferta oficial de un banco o una tienda;</li>
+          <li>eludir el pago de PRO, los anuncios, el programa de cupones o las medidas de protección;</li>
+          <li>interferir en servidores o redes, ni introducir código malicioso; ni</li>
+          <li>distribuir versiones modificadas de la App.</li>
+        </ul>
+      </section>
+
+      <section id="es-ip">
+        <h2>11. Propiedad intelectual</h2>
+        <p>La App y su contenido, incluidos el código, los textos, el diseño, los íconos y las marcas, nos pertenecen a nosotros o a nuestros licenciantes y están protegidos por la ley. Los valores que ingresas siguen siendo tuyos.</p>
+        <p>El software y las fuentes de terceros se usan bajo sus propias licencias. Si envías sugerencias, podemos usarlas para mejorar la App sin compensación. No envíes información confidencial.</p>
+      </section>
+
+      <section id="es-privacy">
+        <h2>12. Privacidad</h2>
+        <p>La <a href="privacy-policy.html">Política de Privacidad</a> explica qué datos se tratan, qué servicios lo hacen y cómo ejercer tus derechos. Para eliminar los datos del programa de cupones, consulta <a href="account-deletion.html">Eliminación de cuenta y datos</a>.</p>
+      </section>
+
+      <section id="es-third-parties">
+        <h2>13. Servicios de terceros</h2>
+        <p>La App se distribuye en Google Play, y su uso también está sujeto a los <a href="https://play.google.com/about/play-terms/" rel="noopener noreferrer">Términos del Servicio de Google Play</a>. La App usa servicios de Google (Google Play, AdMob y Firebase) y datos públicos del Banco Central de Brasil.</p>
+        <p>Estos servicios tienen sus propios términos y pueden cambiar o no estar disponibles. No respondemos por servicios de terceros que no controlamos, salvo cuando la ley lo exija.</p>
+      </section>
+
+      <section id="es-updates">
+        <h2>14. Actualizaciones y disponibilidad</h2>
+        <p>Podemos lanzar actualizaciones, corregir errores y cambiar o discontinuar funciones. No garantizamos que la App funcione sin interrupciones ni en todos los dispositivos y versiones de Android. Los costos de internet corren por tu cuenta.</p>
+        <p>Si una función paga esencial se discontinúa durante un período ya pagado, siguen vigentes tus derechos según la ley y las políticas de Google Play.</p>
+      </section>
+
+      <section id="es-warranties">
+        <h2>15. Exclusión de garantías</h2>
+        <p>En la máxima medida permitida por la ley, la App se ofrece “tal como está” y “según disponibilidad”, sin garantía de exactitud, de adecuación a un fin específico ni de funcionamiento sin errores.</p>
+        <p>Nada en estos Términos excluye garantías o derechos que la ley no permite excluir, incluidos los del Código de Defensa del Consumidor de Brasil (Ley n.º 8.078/1990).</p>
+      </section>
+
+      <section id="es-liability">
+        <h2>16. Limitación de responsabilidad</h2>
+        <p>En la máxima medida permitida por la ley, no respondemos por daños indirectos ni lucro cesante, ni por intereses, multas o pérdidas derivados de decisiones basadas en las estimaciones, de datos mal ingresados o de recordatorios no recibidos.</p>
+        <p>En la misma medida, nuestra responsabilidad total relacionada con la App no superará el mayor valor entre (a) lo que pagaste por la App en los 12 meses anteriores al hecho y (b) USD 10 o su equivalente en moneda local.</p>
+        <p>Estos límites no se aplican al dolo, la culpa grave, los daños personales ni a ninguna responsabilidad que la ley, incluida la de defensa del consumidor, no permita limitar.</p>
+      </section>
+
+      <section id="es-termination">
+        <h2>17. Terminación</h2>
+        <p>Puedes dar por terminados estos Términos en cualquier momento desinstalando la App. Si tienes una suscripción, cancélala también en Google Play.</p>
+        <p>Podemos terminar tu licencia si incumples estos Términos de forma relevante o si la ley lo exige. Cuando sea razonable, te avisaremos antes. Las secciones que por su naturaleza deban continuar siguen vigentes.</p>
+      </section>
+
+      <section id="es-changes">
+        <h2>18. Cambios en estos Términos</h2>
+        <p>Podemos actualizar estos Términos para reflejar cambios en la App, en la ley o en servicios de terceros. La nueva versión se publicará en esta página con una nueva fecha. Si un cambio afecta tus derechos de forma relevante, tomaremos medidas razonables para avisarte en la App o en esta página antes de que entre en vigor.</p>
+        <p>Seguir usando la App después de esa fecha significa aceptar los nuevos Términos. Si no estás de acuerdo, deja de usar la App y cancela la suscripción, si tienes una.</p>
+      </section>
+
+      <section id="es-law">
+        <h2>19. Ley aplicable y conflictos</h2>
+        <p>Estos Términos se rigen por las leyes de Brasil. Si eres consumidor, también te benefician las normas obligatorias del país donde vives.</p>
+        <p>Antes de iniciar un proceso, escribe a <a href="mailto:montanhajr.dev@gmail.com">montanhajr.dev@gmail.com</a> para intentar resolverlo de forma amistosa. Esto no es obligatorio ni limita tu derecho a acudir a los organismos de defensa del consumidor o a los tribunales de tu domicilio.</p>
+      </section>
+
+      <section id="es-general">
+        <h2>20. Disposiciones generales</h2>
+        <ul>
+          <li><strong>Acuerdo completo.</strong> Estos Términos, las reglas del programa de cupones y los términos de Google Play forman el acuerdo sobre la App.</li>
+          <li><strong>Independencia de las cláusulas.</strong> Si una parte es inválida, las demás siguen vigentes.</li>
+          <li><strong>Renuncia.</strong> No exigir una regla en un momento no significa renunciar a ella.</li>
+          <li><strong>Cesión.</strong> No puedes transferir estos Términos sin nuestro consentimiento. Podemos transferirlos a quien asuma la App, preservando tus derechos.</li>
+          <li><strong>Idioma.</strong> Estos Términos están en portugués, inglés y español. Si hay diferencias, vale la versión en portugués, salvo que la ley de defensa del consumidor de tu país dé preferencia a tu idioma.</li>
+        </ul>
+      </section>
+
+      <section id="es-contact">
+        <h2>21. Contacto</h2>
+        <p>Preguntas sobre estos Términos o sobre la App:<br>Mauricio Montanha Junior<br><a href="mailto:montanhajr.dev@gmail.com">montanhajr.dev@gmail.com</a></p>
+        <p>Buscamos responder en un plazo razonable, normalmente en un máximo de 30 días.</p>
+      </section>
+
+      <p class="back"><a href="#top">Volver arriba ↑</a></p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 Mauricio Montanha Junior</p>
+      <p>Google Play, AdMob, Firebase: Google LLC.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var info = {
+        pt: { lang: 'pt-BR', app: 'À Vista ou Parcelado', title: 'Termos de Uso — À Vista ou Parcelado', skip: 'Ir para o conteúdo' },
+        en: { lang: 'en', app: 'Cash or Installments', title: 'Terms of Use — Cash or Installments', skip: 'Skip to content' },
+        es: { lang: 'es', app: 'Al Contado o En Cuotas', title: 'Términos de Uso — Al Contado o En Cuotas', skip: 'Ir al contenido' }
+      };
+      var key = 'calculejuros-terms-lang';
+      var buttons = document.querySelectorAll('[data-lang]');
+
+      function known(code) {
+        return Object.prototype.hasOwnProperty.call(info, code);
+      }
+
+      function show(code, persist) {
+        document.documentElement.lang = info[code].lang;
+        document.title = info[code].title;
+        document.getElementById('skip-link').textContent = info[code].skip;
+        document.getElementById('brand-name').textContent = info[code].app;
+        document.getElementById('brand').setAttribute('aria-label', info[code].app);
+
+        Object.keys(info).forEach(function (other) {
+          document.getElementById('terms-' + other).hidden = other !== code;
+        });
+        buttons.forEach(function (button) {
+          button.setAttribute('aria-pressed', String(button.getAttribute('data-lang') === code));
+        });
+
+        if (persist) {
+          try { localStorage.setItem(key, code); } catch (error) { /* Navegação privada. */ }
+        }
+      }
+
+      // Ordem: link direto para uma seção, ?lang=, escolha anterior e idioma do navegador.
+      var stored = null;
+      try { stored = localStorage.getItem(key); } catch (error) { /* Navegação privada. */ }
+      var options = [
+        location.hash.slice(1, 3),
+        new URLSearchParams(location.search).get('lang'),
+        stored,
+        (navigator.language || '').slice(0, 2).toLowerCase(),
+        'en'
+      ];
+      show(options.filter(known)[0], false);
+      document.getElementById('lang-toggle').hidden = false;
+
+      if (location.hash.length > 1) {
+        var target = document.getElementById(location.hash.slice(1));
+        if (target) window.scrollTo(0, target.getBoundingClientRect().top + window.pageYOffset);
+      }
+
+      buttons.forEach(function (button) {
+        button.addEventListener('click', function () {
+          show(button.getAttribute('data-lang'), true);
+          window.scrollTo(0, 0);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
