@@ -7,7 +7,10 @@
   <meta name="description" content="Termos de Uso do aplicativo À Vista ou Parcelado (Cash or Installments / Al Contado o En Cuotas), de Mauricio Montanha Junior.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#1e1633">
-  <link rel="icon" href="logo.png">
+  <link rel="icon" href="logo.png?v=2">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@900&amp;family=Roboto:wght@400;500;700&amp;display=swap">
   <style>
     :root {
       --bg: #f6f5fa;
@@ -283,6 +286,60 @@
       a { color: #000; }
     }
 
+    /* Estilo da versão 2.0.0: faixa escura e letra condensada de etiqueta. */
+    html { background: var(--bg); }
+
+    body { font-family: Roboto, system-ui, -apple-system, "Segoe UI", sans-serif; overflow-x: clip; }
+
+    h1, h2, .brand {
+      font-family: "Roboto Condensed", "Arial Narrow", Roboto, sans-serif;
+      font-weight: 900;
+      letter-spacing: -.01em;
+    }
+
+    .site-header { background: #1e1633; border-bottom: 0; }
+
+    .brand { color: #fff; font-size: 1.25rem; }
+
+    .lang-toggle { background: rgba(255, 255, 255, .12); }
+
+    .lang-toggle button { color: #cfc7e8; }
+
+    .lang-toggle button[aria-pressed="true"] { background: #fff; color: #1e1633; }
+
+    .site-header :focus-visible { outline-color: #fff; }
+
+    main { padding-top: 0; }
+
+    .hero {
+      margin-top: -2px;
+      padding: 2rem 0 2.5rem;
+      background: #1e1633;
+      box-shadow: 0 0 0 100vmax #1e1633;
+      clip-path: inset(0 -100vmax);
+    }
+
+    .hero h1 { color: #fff; font-size: clamp(2.75rem, 11vw, 4.5rem); line-height: 1; }
+
+    .hero .eyebrow, .hero .meta { color: #cfc7e8; }
+
+    .hero .eyebrow { letter-spacing: 0; text-transform: none; font-size: 1rem; }
+
+    .lead { margin-top: 2rem; }
+
+    h2 { font-size: 1.6rem; line-height: 1.15; }
+
+    .toc h2 { font-size: 1.3rem; letter-spacing: -.01em; text-transform: none; color: var(--text); }
+
+    .toc { border-radius: 20px; }
+
+    .callout { border-left: 0; border-radius: 20px; padding: 1.25rem 1.4rem; }
+
+    @media print {
+      .hero { background: none; box-shadow: none; }
+      .hero h1, .hero .eyebrow, .hero .meta { color: #000; }
+    }
+
     @media (max-width: 480px) {
       .brand span { display: none; }
     }
@@ -294,7 +351,7 @@
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="index.html" aria-label="À Vista ou Parcelado" id="brand">
-        <img src="logo.png" width="32" height="32" alt="">
+        <img src="logo.png?v=2" width="40" height="40" alt="">
         <span id="brand-name">À Vista ou Parcelado</span>
       </a>
 
@@ -308,9 +365,11 @@
 
   <main id="content" class="wrap">
     <article id="terms-pt" lang="pt-BR">
-      <p class="eyebrow">À Vista ou Parcelado · Legal</p>
-      <h1>Termos de Uso</h1>
-      <p class="meta">Última atualização: 26 de dezembro de 2026 · Versão 1.0</p>
+      <div class="hero">
+        <p class="eyebrow">À Vista ou Parcelado</p>
+        <h1>Termos de Uso</h1>
+        <p class="meta">Última atualização: 26 de dezembro de 2026 · Versão 1.0</p>
+      </div>
 
       <p class="lead">Estes Termos de Uso (“Termos”) regem o uso do aplicativo Android À Vista ou Parcelado, também publicado como Cash or Installments e Al Contado o En Cuotas (o “App”), por Mauricio Montanha Junior (“nós”). Ao baixar, instalar ou usar o App, você concorda com estes Termos. Se não concordar, não use o App.</p>
 
@@ -518,9 +577,11 @@
     </article>
 
     <article id="terms-en" lang="en" hidden>
-      <p class="eyebrow">Cash or Installments · Legal</p>
-      <h1>Terms of Use</h1>
-      <p class="meta">Last updated: December 26, 2026 · Version 1.0</p>
+      <div class="hero">
+        <p class="eyebrow">Cash or Installments</p>
+        <h1>Terms of Use</h1>
+        <p class="meta">Last updated: December 26, 2026 · Version 1.0</p>
+      </div>
 
       <p class="lead">These Terms of Use (“Terms”) govern your use of the Android application Cash or Installments, also published as À Vista ou Parcelado and Al Contado o En Cuotas (the “App”), by Mauricio Montanha Junior (“we”, “us”). By downloading, installing or using the App, you agree to these Terms. If you do not agree, do not use the App.</p>
 
@@ -728,9 +789,11 @@
     </article>
 
     <article id="terms-es" lang="es" hidden>
-      <p class="eyebrow">Al Contado o En Cuotas · Legal</p>
-      <h1>Términos de Uso</h1>
-      <p class="meta">Última actualización: 26 de diciembre de 2026 · Versión 1.0</p>
+      <div class="hero">
+        <p class="eyebrow">Al Contado o En Cuotas</p>
+        <h1>Términos de Uso</h1>
+        <p class="meta">Última actualización: 26 de diciembre de 2026 · Versión 1.0</p>
+      </div>
 
       <p class="lead">Estos Términos de Uso (“Términos”) rigen el uso de la aplicación para Android Al Contado o En Cuotas, también publicada como À Vista ou Parcelado y Cash or Installments (la “App”), por Mauricio Montanha Junior (“nosotros”). Al descargar, instalar o usar la App, aceptas estos Términos. Si no estás de acuerdo, no uses la App.</p>
 
